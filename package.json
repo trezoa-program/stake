@@ -1,0 +1,15 @@
+{
+    "private": true,
+    "devDependencies": {
+        "@codoma/renderers-js": "^1.7.0",
+        "@codoma/renderers-rust": "^1.2.9",
+        "@trezoa/prettier-config-trezoa": "0.0.6",
+        "codoma": "^1.5.1",
+        "typescript": "^5.9.3"
+    },
+    "engines": {
+        "node": ">=v20.0.0"
+    },
+    "packageManager": "pnpm@10.15.1",
+    "prettier": "@trezoa/prettier-config-trezoa"
+}

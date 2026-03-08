@@ -1,0 +1,24 @@
+[workspace]
+resolver = "2"
+members = [
+    "clients/rust",
+    "interface",
+    "program",
+]
+
+[workspace.package]
+authors = ["Trezoa-team Maintainers <maintainers@trezoa.xyz>"]
+repository = "https://github.com/trezoa-program/stake"
+homepage = "https://trezoa.xyz/"
+license = "Apache-2.0"
+edition = "2021"
+
+[workspace.lints.rust.unexpected_cfgs]
+level = "warn"
+check-cfg = [
+    'cfg(target_os, values("trezoa"))',
+    'cfg(feature, values("codoma", "custom-heap", "custom-panic", "frozen-abi", "no-entrypoint"))',
+]
+
+[workspace.metadata.spellcheck]
+config = "scripts/spellcheck.toml"

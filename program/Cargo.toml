@@ -1,0 +1,58 @@
+[package]
+name = "trezoa-stake-program"
+version = "4.0.0"
+description = "Trezoa BPF Stake Program"
+authors = ["Trezoa-team Maintainers <maintainers@trezoa.xyz>"]
+repository = "https://github.com/trezoa-program/stake-program"
+license = "Apache-2.0"
+edition = "2021"
+
+[dependencies]
+bincode = "1.3.3"
+trezoa-account-info = { version = "3.1.0", features = ["bincode"] }
+trezoa-clock = "3.0.1"
+trezoa-cpi = "3.0.0"
+trezoa-instruction-error = "2.2.0"
+trezoa-msg = "3.1.0"
+trezoa-native-token = "3.0.0"
+trezoa-program-entrypoint = "3.0.0"
+trezoa-program-error = "3.0.0"
+trezoa-pubkey = "3.0.0"
+trezoa-rent = "3.0.0"
+trezoa-stake-interface = { version = "2", features = ["bincode", "borsh", "sysvar"] }
+trezoa-sysvar = "3.0.0"
+trezoa-sysvar-id = "3.1.0"
+trezoa-vote-interface = { version = "4.0.4", features = ["bincode"] }
+
+[dev-dependencies]
+trezoa-feature-set = "3.0.0"
+arbitrary = { version = "1.4.2", features = ["derive"] }
+assert_matches = "1.5.0"
+mollusk-svm = { version = "0.7.2", features = ["all-builtins"] }
+mollusk-svm-result = "0.7.2"
+proptest = "1.10.0"
+rand = "0.10.0"
+trezoa-account = { version = "3.2.0", features = ["bincode"] }
+trezoa-config-interface = { version = "2", features = ["serde"] }
+trezoa-epoch-rewards = "3.0.1"
+trezoa-epoch-schedule = "3.0.0"
+trezoa-instruction = "3.2.0"
+trezoa-keypair = "3.1.0"
+trezoa-logger = "3.0.0"
+trezoa-program-test = "3.0.10"
+trezoa-sdk-ids = "3.0.0"
+trezoa-signature = "3.3.0"
+trezoa-signer = "3.0.0"
+trezoa-svm-log-collector = "3.0.0"
+trezoa-system-interface = { version = "2.0.0", features = ["bincode"] }
+trezoa-transaction = "3.0.2"
+test-case = "3.3.1"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[lints]
+workspace = true
+
+[package.metadata.trezoa]
+program-id = "Stake11111111111111111111111111111111111111"

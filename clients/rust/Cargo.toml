@@ -1,0 +1,27 @@
+[package]
+name = "trezoa-stake-client"
+version = "0.0.0"
+description = "A generated Rust library for the Stake program"
+repository = "https://github.com/trezoa-program/stake"
+edition = "2021"
+readme = "README.md"
+license-file = "../../LICENSE"
+
+[features]
+serde = ["dep:serde", "dep:serde_with"]
+
+[dependencies]
+borsh = { version = "1.6", features = ["derive"] }
+num-derive = "0.4"
+num-traits = "0.2"
+serde = { version = "1.0", features = ["derive"], optional = true }
+serde_with = { version = "3.17", optional = true }
+trezoa-account-info = "^3.1"
+trezoa-cpi = "3.0"
+trezoa-instruction = "3.2"
+trezoa-program-error = "3.0"
+trezoa-pubkey = { version = "3.0", features = ["borsh", "serde"] }
+thiserror = "2.0"
+
+[dev-dependencies]
+assert_matches = "1.5.0"
